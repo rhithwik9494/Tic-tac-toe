@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1727787434 source:e:\ds\ds_lab\tic_tac_tic\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<string.h>
+
